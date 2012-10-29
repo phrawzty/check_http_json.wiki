@@ -1,0 +1,1 @@
+Welcome to the check_http_json wiki!
